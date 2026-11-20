@@ -31,6 +31,14 @@ Waiting for month-end accounting reports hides which individual shipments actual
 | **Multi-Currency Freight Invoice Conversion (`USD`, `EUR`, `CNY`, `GBP`)** | Paying ocean carriers in USD, origin agents in CNY or EUR, and billing clients in local currency using manual calculator rates causes month-end exchange rate losses. | Converts every mixed-currency AR and AP line item into your **single Base Reporting Currency** using a central FX lookup table, flagging any unconfigured currency code immediately. |
 | **Missing Vendor Bills & Broken Spreadsheet Typo Detection** | A single typo in a Booking ID inside a manual `SUMIFS` or `VLOOKUP` sheet silently drops a $2,000 carrier bill to `$0`, inflating profit and overpaying sales commissions. | Runs an automatic **Data-Health Check** (`ERR: UNKNOWN_CURRENCY`, `ERR: INVALID_BOOKING`) that highlights broken rows in plain sight while keeping your dashboard totals intact. |
 
+## Spreadsheet Preview
+
+Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+
+**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/16q8sSU5Mg8p20HG2B61OGjLDMbod80v1/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+
 ---
 
 ## How to Calculate Shipment Profit & Run a Freight Job Costing Audit (4-Step Beginner Tutorial)
