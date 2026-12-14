@@ -869,7 +869,7 @@ Explore adjacent Excel decision-support tools for logistics, cross-border trade,
 
 - **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolidates customs clearance and fleet execution data into a single container-level profitability view across logistics entities.
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measures multi-currency trade profitability across cross-border operations after currency effects.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculates SKU-level landed costs, freight, duties, FX, and pocket-margin price waterfalls for cross-border wholesale pricing.
+- **[B2B-Distribution-Pricing](https://github.com/HyVoid/B2B-Distribution-Pricing)** — Calculates SKU-level landed costs, freight, duties, FX, and pocket-margin price waterfalls for cross-border wholesale pricing.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles estimated versus actual freight, duty, FX, and drayage landed costs alongside retailer remittance deductions.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Distributes shared supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts short-term liquidity when customer AR collections and carrier or vendor AP payment cycles diverge.
